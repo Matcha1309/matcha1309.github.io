@@ -53,7 +53,7 @@ Rok brzy skončí a nový snad vzápětí začne.
 {% endstrip %}
 
 Abychom se vrátili k těm Vánocům: když jsem byla malá, babička měla sousedku, která vždy v prosinci vyvěsila z okna Santa Clause, který šplhá s pytlem dárků do domu. Jenže jak se tak Santa visící na laně pohyboval ve větru, vypadal lehce oběšeně. Takže vždycky, když jsme jeli kolem, volali jsme, že už jedeme kolem oběšence. Každé Vánoce jsme se na něj těšili a oběšený Santa se stal tak trošku symbolem Vánoc. Visel, blednul a houpal se, každý rok chatrnější a chatrnější. Až tam jeden rok prostě nebyl. Mám pocit, že kdybych žila ve Vánočním filmu, tak tento okamžik divák považuje za symbol konce dětství a ztráty naivní nevinnosti...  
-Takže tady krom jasného odkazu na tarotovou kartu přidávám i předvánoční vzpomínku na dětství. 
+Takže tady krom jasného odkazu na tarotovou kartu přidávám i předvánoční vzpomínku na dětství a příslovečnou výpověď o povaze Vánoc. 
 
 {% strip %}
 ![22](/assets/img/kalendar25/22.jpg)
